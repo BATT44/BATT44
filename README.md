@@ -10,4 +10,4 @@ Check link 4more Inf.
   <summary> $${\color{#BBBBcC} ponies }$$ </summary>
 - My style is completely my own idea, I get very confused when someone says that I have the same style as them and get called a reference or style stealer?. If it is the same then I am so sorry.</details> </p>
 
-<img width="400" alt="Image" src="https://github.com/user-attachments/assets/0f2fcc85-3b69-43c2-8466-c47182ebe267" />
+<img width="700" alt="Image" src="https://github.com/user-attachments/assets/295150a7-1a62-4f56-9c38-27c686c3d937" />
