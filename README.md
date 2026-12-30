@@ -10,7 +10,7 @@ Check link 4more Inf.
   <summary> $${\color{#BBBBcC} ponies }$$ </summary>
 - My style is completely my own idea, I get very confused when someone says that I have the same style as them and get called a reference or style stealer?. If it is the same then I am so sorry.</details> </p>
 
-<details><summary>my blacklist!</summary>[Cupcake-bug] Another Vietnamese jerk I know.Why is he on my blacklist? Because of the things he does.Not just once, but many times,he lied about their own death,he lied about having surgery, being assassinated, and all sorts of other things.
+<details><summary>my blacklist!</summary>[Cupcake-bug] or [Sleelluvr] alt account.Another Vietnamese jerk I know.Why is he on my blacklist? Because of the things he does.Not just once, but many times,he lied about their own death,he lied about having surgery, being assassinated, and all sorts of other things.
 
   - he once tried to confess they feelings to one of the members of my group and failed.funny isn't? 
 
